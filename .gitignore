@@ -1,0 +1,9 @@
+node_modules
+dist
+.DS_Store
+*.log
+audio-preview
+models-src
+audio-src
+.claude/
+__pycache__/
